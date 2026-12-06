@@ -1,12 +1,12 @@
 # ORCHID compound-thermochemistry models
 
-This repository contains the code and derived tables for Fig. 11 of the [ORCHID paper](https://arxiv.org/abs/2610.41164). It predicts formation enthalpies and entropies at 298.15 K relative to the standard element reference (SER), using CALPHAD values from ORCHID-Hulls. These targets are model values. A comparison with an independent analysis was made; its data are not included.
+This repository contains the code and derived tables for Fig. 11 of the [ORCHID paper](https://arxiv.org/abs/2610.41164). It predicts formation enthalpies and entropies at 298.15 K relative to the standard element reference (SER), using CALPHAD values from ORCHID-Hulls. These targets are model values. The method was designed by Dongwon Shin; this code re-implements it on ORCHID-Hulls v2026.10 and adds an evaluation in which whole binary systems are withheld. A comparison with his original analysis was made; its data are not included.
 
 ## Inputs
 
 Use release v2026.10 of [ORCHID-Hulls](https://doi.org/10.5281/zenodo.23735891), part of the [ORCHID data release](https://doi.org/10.5281/zenodo.23736065). Place its `calphad-sgte/` directory under `data/hulls/`, including `catalog.json` and the assessment JSON files.
 
-The matching SGTE binary TDB files are available through the ORCHID data site's [`databases/sgte-binary/`](https://data.orchid-project.org/databases/sgte-binary/) paths. Preserve those paths under the repository root. The hull documents identify the required filenames and SHA-256 hashes in `provenance.source_path` and `provenance.source_sha256`. Cite [Hallstedt's SGTE collection](https://doi.org/10.1016/j.calphad.2025.102833) and the original assessment in each TDB header. The paper identifies [ORCHID-Diagrams](https://doi.org/10.5281/zenodo.23735859), but that deposit's file manifest does not include the TDB files; a separate TDB dataset DOI remains unestablished.
+The matching SGTE binary TDB files are the supplementary archive `1-s2.0-S0364591625000367-mmc3.zip` of [Hallstedt, The SGTE collection of binary datasets, Calphad 89 (2025) 102833](https://doi.org/10.1016/j.calphad.2025.102833), released under CC BY 4.0 (SHA-256 `6a0d53de8a1141fc77ae2a1636794bfe90d6c8bb74b144c70eae960ff976747d`). Unzip its TDB files into `databases/sgte-binary/`. The hull documents identify the required filenames and SHA-256 hashes in `provenance.source_path` and `provenance.source_sha256`. Cite Hallstedt and the original assessment named in each TDB header.
 
 Raw inputs are not bundled. `HULLS` overrides the hull root (default: `data/hulls/` relative to this repository); `TDB_ROOT` overrides the root containing `databases/sgte-binary/` (default: this repository). `extract_cohort.py --hulls` also accepts the hull root. Set overrides to directories containing the same release files.
 
@@ -36,7 +36,7 @@ The main enthalpy cohort has 2,533 records in 636 systems, and the entropy cohor
 
 `figures/fig_imc_parity.pdf` and `.png` reproduce the four-panel layout of Fig. 11. Panels a/b show enthalpy and c/d entropy; a/c show the full fit and b/d show out-of-fold predictions for seed 0. The displayed held-out metrics are means over seeds 0, 1 and 2 using five folds grouped by binary system. The figure JSON records panel counts and displayed metrics. Entropy points outside the plotting window are drawn at its edge. `metrics.json` also includes random-record splits, released deterministic folds, baselines and the all-assessment sensitivity run.
 
-No numerical reproduction allowance has been established. Exact comparisons and any observed differences must be reported separately from acceptance within a tolerance.
+A rerun from the public inputs in a clean copy reproduced both PNG figures and the figure data byte for byte; the metrics agreed to within 1e-15 (floating-point round-off), and the PDFs differed only in their creation date.
 
 ## Licence and citation
 

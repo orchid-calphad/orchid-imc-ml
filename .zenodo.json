@@ -1,12 +1,16 @@
 {
   "upload_type": "software",
   "title": "ORCHID compound-thermochemistry models (code for Fig. 11 of the ORCHID paper)",
-  "description": "Code and derived tables for the formation-enthalpy and formation-entropy models in Fig. 11 of the ORCHID paper.",
+  "description": "Code and derived tables for the formation-enthalpy and formation-entropy models in Fig. 11 of the ORCHID paper. The method was designed by Dongwon Shin; this code re-implements it on ORCHID-Hulls v2026.10 and adds an evaluation in which whole binary systems are withheld.",
   "license": "MIT",
   "creators": [
     {
       "name": "Arróyave, Raymundo",
       "affiliation": "Texas A&M University"
+    },
+    {
+      "name": "Saal, James E.",
+      "affiliation": "Citrine Informatics"
     },
     {
       "name": "Shin, Dongwon",
