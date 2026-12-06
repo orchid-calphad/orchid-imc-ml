@@ -40,4 +40,4 @@ A rerun from the public inputs in a clean copy reproduced both PNG figures and t
 
 ## Licence and citation
 
-Code is MIT-licensed (see `LICENSE`). The derived tables retain the CC BY 4.0 attribution of ORCHID and the SGTE source data; cite the linked datasets, Hallstedt and the original assessments. `CITATION.cff` gives the preferred paper citation. `.zenodo.json` is draft deposit metadata.
+Code is MIT-licensed (see `LICENSE`). The derived tables retain the CC BY 4.0 attribution of ORCHID and the SGTE source data; cite the linked datasets, Hallstedt and the original assessments. `CITATION.cff` gives the preferred paper citation.
