@@ -1,0 +1,43 @@
+{
+ "style": "ORCHID_paper house style, 2x2 cards, hexbin density (log)",
+ "width_mm": 89,
+ "height_mm": 92,
+ "panels": [
+  {
+   "panel": "a",
+   "target": "H",
+   "evaluation": "in_sample",
+   "n": 2533,
+   "clipped_to_window": 0,
+   "R2": 0.9934844400257578,
+   "MAE": 1.5804744450497024
+  },
+  {
+   "panel": "b",
+   "target": "H",
+   "evaluation": "grouped_cv",
+   "n": 2533,
+   "clipped_to_window": 0,
+   "R2": 0.8625544677447964,
+   "MAE": 6.816731924536246
+  },
+  {
+   "panel": "c",
+   "target": "S",
+   "evaluation": "in_sample",
+   "n": 2490,
+   "clipped_to_window": 18,
+   "R2": 0.8107706333896827,
+   "MAE": 1.6597667942185084
+  },
+  {
+   "panel": "d",
+   "target": "S",
+   "evaluation": "grouped_cv",
+   "n": 2490,
+   "clipped_to_window": 18,
+   "R2": 0.11887287710502552,
+   "MAE": 3.960924185750571
+  }
+ ]
+}

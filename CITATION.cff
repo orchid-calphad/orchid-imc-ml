@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the ORCHID paper and the data sources used."
+type: software
+title: "ORCHID compound-thermochemistry models (code for Fig. 11 of the ORCHID paper)"
+authors:
+  - family-names: "Arróyave"
+    given-names: "Raymundo"
+    affiliation: "Texas A&M University"
+  - family-names: "Shin"
+    given-names: "Dongwon"
+    affiliation: "Oak Ridge National Laboratory"
+license: MIT
+preferred-citation:
+  type: article
+  title: "ORCHID: finite-temperature thermodynamic evidence for CALPHAD assessment and machine-learned potentials, toward computational materials discovery"
+  authors:
+    - family-names: "Arróyave"
+      given-names: "Raymundo"
+    - family-names: "Saal"
+      given-names: "James E."
+    - family-names: "Shin"
+      given-names: "Dongwon"
+  url: "https://arxiv.org/abs/2610.41164"

@@ -1,0 +1,12 @@
+# Versions installed for the original analysis; Python 3.13.15.
+scikit-learn==1.9.1
+matminer==0.10.1
+pymatgen==2026.10.24
+pandas==2.3.3
+pycalphad==0.11.2
+numpy==2.5.4
+scipy==1.18.1
+matplotlib==3.11.2
+symengine==0.13.0
+joblib==1.6.0
+threadpoolctl==3.7.0

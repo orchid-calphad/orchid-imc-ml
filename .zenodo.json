@@ -1,0 +1,24 @@
+{
+  "upload_type": "software",
+  "title": "ORCHID compound-thermochemistry models (code for Fig. 11 of the ORCHID paper)",
+  "description": "Code and derived tables for the formation-enthalpy and formation-entropy models in Fig. 11 of the ORCHID paper.",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Arróyave, Raymundo",
+      "affiliation": "Texas A&M University"
+    },
+    {
+      "name": "Shin, Dongwon",
+      "affiliation": "Oak Ridge National Laboratory"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://arxiv.org/abs/2610.41164",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Draft metadata. This work was supported by the U.S. National Science Foundation under awards OAC-2608825 (CSSI Elements: PhaseForge) and DMR-2534344 (Autonomous Robotic Metallurgist: An NSF Materials Innovation Platform, ARM-MIP). Code is MIT-licensed; the derived data retain CC BY 4.0 attribution."
+}
