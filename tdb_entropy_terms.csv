@@ -396,8 +396,6 @@ AlEr-22Xu,ALER2_C37,ok,3.0,3.0,-87000.00000000001,2.5056000000000256,False,False
 AlFe-07Zha,AL13FE4,not_line_compound(2 G params),,,,,,,
 AlFe-07Zha,AL2FE,ok,3.0,3.0,-99525.99999999999,19.810999999999996,False,False,"Piecewise((-99526.0 + 2.0*GHSERAL + GHSERFE + 19.811*T, 0.01 <= T), (0, True))"
 AlFe-07Zha,AL5FE2,ok,7.0,7.0,-228250.0,48.99999999999998,False,False,"Piecewise((-228250.0 + 5.0*GHSERAL + 2.0*GHSERFE + 49.0*T, 0.01 <= T), (0, True))"
-AlFe-07Zha,B2_BCC,not_line_compound(4 G params),,,,,,,
-AlFe-07Zha,BCC_A2,not_line_compound(2 G params),,,,,,,
 AlFe-09Jac,AL13FE4,not_line_compound(2 G params),,,,,,,
 AlFe-09Jac,AL5FE2,ok,7.0,7.0,-228576.00000000003,48.995030000000085,False,False,"Piecewise((-228576.0 + 5.0*GHSERAL + 2.0*GHSERFE + 48.99503*T, 0.01 <= T), (0, True))"
 AlFe-09Jac,BCC_A2,not_line_compound(2 G params),,,,,,,
@@ -415,17 +413,19 @@ AlFe-17Zhe,AL2FE,ok,3.0,3.0,-103900.0,23.000000000000007,False,False,"Piecewise(
 AlFe-17Zhe,AL5FE2,ok,7.0,7.0,-235600.00000000003,54.30000000000005,False,False,"Piecewise((-235600.0 + 5.0*GHSERAL + 2.0*GHSERFE + 54.3*T, 0.01 <= T), (0, True))"
 AlFe-17Zhe,B2_BCC,not_line_compound(2 G params),,,,,,,
 AlFe-17Zhe,BCC_4SL,not_line_compound(14 G params),,,,,,,
+AlFe-18Zie,A2_BCC,not_line_compound(2 G params),,,,,,,
 AlFe-18Zie,AL13FE4,not_line_compound(2 G params),,,,,,,
 AlFe-19Ran,AL13FE4,not_line_compound(4 G params),,,,,,,
 AlFe-19Ran,AL2FE,not_line_compound(4 G params),,,,,,,
+AlFe-19Ran,B2_BCC,not_line_compound(2 G params),,,,,,,
 AlFe-21Mur,AL13FE4,not_line_compound(2 G params),,,,,,,
 AlFe-21Mur,AL2FE,ok,3.0,3.0,-104000.0,23.000000000000007,False,False,"Piecewise((-104000.0 + 2.0*GHSERAL + GHSERFE + 23.0*T, 0.01 <= T), (0, True))"
 AlFe-21Mur,AL5FE2,ok,7.0,7.0,-235600.0,53.99999999999998,False,False,"Piecewise((-235600.0 + 5.0*GHSERAL + 2.0*GHSERFE + 54.0*T, 0.01 <= T), (0, True))"
+AlFe-21Mur,BCC_4SL,not_line_compound(14 G params),,,,,,,
 AlFe-93Sei-LB,AL13FE4,not_line_compound(2 G params),,,,,,,
 AlFe-93Sei-LB,AL5FE2,ok,7.0,7.0,-228576.00000000003,48.995030000000085,False,False,"Piecewise((-228576.0 + 5.0*GHSERAL + 2.0*GHSERFE + 48.99503*T, 0.01 <= T), (0, True))"
-AlFe-93Sei-LB,B2_BCC,not_line_compound(4 G params),,,,,,,
-AlFe-93Sei-LB,BCC_A2,not_line_compound(2 G params),,,,,,,
 AlFe-23Ila,AL13FE4,not_line_compound(2 G params),,,,,,,
+AlFe-23Ila,AL2FE,not_line_compound(2 G params),,,,,,,
 AlGd-03Cac-LB,AL2GD3,ok,5.0,5.0,-220000.0,55.89000000000001,False,False,"Piecewise((-220000.0 + 2.0*GHSERAL + 3.0*GHSERGD + 55.89*T, 0.01 <= T), (0, True))"
 AlGd-03Cac-LB,AL3GD_D019,ok,4.0,4.0,-165000.00000000003,29.610000000000046,False,False,"Piecewise((-165000.0 + 3.0*GHSERAL + GHSERGD + 29.61*T, 0.01 <= T), (0, True))"
 AlGd-03Cac-LB,ALGD,ok,2.0,2.0,-98000.0,23.000000000000007,False,False,"Piecewise((-98000.0 + GHSERAL + GHSERGD + 23.0*T, 0.01 <= T), (0, True))"
@@ -647,7 +647,6 @@ AlNi-05Mie,AL3NI_D011,ok,4.0,4.0,-193934.92,49.19652000000004,False,False,"Piece
 AlNi-05Mie,ALNI3_L12,ok,1.0,1.0,-42091.08716532411,6.824619298441229,True,False,"Piecewise((-42920.0 + 0.24*GHSERAL + 0.76*GHSERNI + 21.0*T - 2.0*T*log(T), 0.01 <= T), (0, True))"
 AlNi-11Che,AL3NI5,ok,1.0,1.0,-55507.90000000001,7.1800000000000095,False,False,"Piecewise((-55507.9 + 0.375*GHSERAL + 0.625*GHSERNI + 7.18*T, 0.01 <= T), (0, True))"
 AlNi-11Che,AL3NI_D011,ok,4.0,0.0,-151242.04769891524,-137.43503190376364,True,False,"Piecewise((4.0*GAL3NI, 0.01 <= T), (0, True))"
-AlNi-14Zhu,A1_FCC,not_line_compound(2 G params),,,,,,,
 AlNi-14Zhu,AL3NI5,ok,8.0,8.0,-436336.0,42.327999999999946,False,False,"Piecewise((-436336.0 + 3.0*GHSERAL + 5.0*GHSERNI + 42.328*T, 0.01 <= T), (0, True))"
 AlNi-14Zhu,AL3NI_D011,ok,4.0,4.0,-175631.99999999997,33.367999999999945,False,False,"Piecewise((-175632.0 + 3.0*GHSERAL + GHSERNI + 33.368*T, 0.01 <= T), (0, True))"
 AlNi-88Ans,AL3NI2_D513,not_line_compound(4 G params),,,,,,,
@@ -910,11 +909,11 @@ AlZr-15Fis,AL3ZR_D023,ok,4.0,4.0,-188931.5731564558,21.110624903739726,True,Fals
 AlZr-15Fis,ALZR2_B82,ok,3.0,3.0,-109474.82470886082,4.66526263028784,True,False,"Piecewise((-104004.0 + GHSERAL + 2.0*GHSERZR - 88.89225*T + 13.2*T*log(T), 0.01 <= T), (0, True))"
 AlZr-15Fis,ALZR3_L12,ok,4.0,4.0,-118022.43294514774,8.57279017371708,True,False,"Piecewise((-110728.0 + GHSERAL + 3.0*GHSERZR - 116.17056*T + 17.6*T*log(T), 0.01 <= T), (0, True))"
 AlZr-15Fis,ALZR_B33,ok,2.0,2.0,-91678.03647257389,4.1936350868585714,True,False,"Piecewise((-88030.82 + GHSERAL + GHSERZR - 58.17804*T + 8.8*T*log(T), 0.01 <= T), (0, True))"
-AlZr-18Khv,AL2ZR_C14,ok,3.0,3.0,-156349.961986145,15.160044838177484,True,False,"Piecewise((-150858.0 + 2.0*GHSERAL + GHSERZR - 78.75894*T + 13.251*T*log(T), 0.01 <= T), (0, True))"
-AlZr-18Khv,AL3ZR2,ok,5.0,5.0,-252015.9091532797,18.612857642619705,True,False,"Piecewise((-243045.0 + 3.0*GHSERAL + 2.0*GHSERZR - 134.8002*T + 21.645*T*log(T), 0.01 <= T), (0, True))"
+AlZr-18Khv,AL2ZR_C14,ok,3.0,3.0,-156349.9619861451,15.160044838177676,True,False,"Piecewise((-150858.0 + 2.0*GHSERAL + GHSERZR - 78.75894*T + 13.251*T*log(T), 0.01 <= T), (0, True))"
+AlZr-18Khv,AL3ZR2,ok,5.0,5.0,-252015.90915327976,18.6128576426198,True,False,"Piecewise((-243045.0 + 3.0*GHSERAL + 2.0*GHSERZR - 134.8002*T + 21.645*T*log(T), 0.01 <= T), (0, True))"
 AlZr-18Khv,AL3ZR_D023,ok,4.0,4.0,-188931.5731564558,21.110624903739726,True,False,"Piecewise((-182476.0 + 3.0*GHSERAL + GHSERZR - 89.28724*T + 15.576*T*log(T), 0.01 <= T), (0, True))"
 AlZr-18Khv,ALZR2_B82,ok,3.0,3.0,-109474.82470886082,4.66526263028784,True,False,"Piecewise((-104004.0 + GHSERAL + 2.0*GHSERZR - 88.89225*T + 13.2*T*log(T), 0.01 <= T), (0, True))"
-AlZr-18Khv,ALZR3_L12,ok,4.0,4.0,-118022.43294514774,8.57279017371708,True,False,"Piecewise((-110728.0 + GHSERAL + 3.0*GHSERZR - 116.17056*T + 17.6*T*log(T), 0.01 <= T), (0, True))"
+AlZr-18Khv,ALZR3_L12,ok,4.0,4.0,-118022.43294514778,8.572790173717175,True,False,"Piecewise((-110728.0 + GHSERAL + 3.0*GHSERZR - 116.17056*T + 17.6*T*log(T), 0.01 <= T), (0, True))"
 AlZr-18Khv,ALZR_B33,ok,2.0,2.0,-91678.03647257389,4.1936350868585714,True,False,"Piecewise((-88030.82 + GHSERAL + GHSERZR - 58.17804*T + 8.8*T*log(T), 0.01 <= T), (0, True))"
 AlZr-18Tam,AL2ZR3,ok,5.0,5.0,-209645.00000000003,23.510000000000037,False,False,"Piecewise((-209645.0 + 2.0*GHSERAL + 3.0*GHSERZR + 23.51*T, 0.01 <= T), (0, True))"
 AlZr-18Tam,AL2ZR_C14,ok,3.0,3.0,-154338.0,26.483999999999988,False,False,"Piecewise((-154338.0 + 2.0*GHSERAL + GHSERZR + 26.484*T, 0.01 <= T), (0, True))"
@@ -1768,7 +1767,7 @@ NbC-90Hua,FCC_A1,not_line_compound(2 G params),,,,,,,
 NbC-90Hua,HCP_A3,not_line_compound(2 G params),,,,,,,
 NbC-97Hua-LB,HCP_A3,not_line_compound(2 G params),,,,,,,
 NbC-16Pen,HCP_A3,not_line_compound(2 G params),,,,,,,
-NdC-15Bia,NDC2_C11A,not_line_compound(2 G params),,,,,,,
+NdC-15Bia,ND2C3_D5C,not_line_compound(0 G params),,,,,,,
 PrC-11Pen,PR2C3_D5C,not_line_compound(2 G params),,,,,,,
 PrC-11Pen,PRC2_C11A,ok,3.0,3.0,-84559.49999999999,-6.600000000000021,False,False,"Piecewise((-84559.5 + 2.0*GHSERCC + GHSERPR - 6.6*T, 0.01 <= T), (0, True))"
 PuC-08Fis,PU2C3_D5C,ok,1.0,0.0,-28103.505235451492,-38.2556828968139,True,False,"Piecewise((-37058.01 + 103.65402*T - 19.36392*T*log(T) - 0.005193157*T**2.0, 0.01 <= T), (0, True))"
@@ -2047,10 +2046,8 @@ CeNi-23Ye,CENI_B33,ok,2.0,2.0,-62369.99999999999,-3.142000000000002,False,False,
 CeO-06Zin,CE11O20,ok,31.0,0.0,-11157401.104897292,-1018.684682779425,True,False,"Piecewise((-121419.0 + 2.0*GCE2O3F + 7.0*GCEO2 - 40.45*T, 0.01 <= T), (0, True))"
 CeO-06Zin,CE7O12,ok,19.0,0.0,-6839374.550548323,-635.2573572220125,True,False,"Piecewise((-133719.0 + 2.0*GCE2O3F + 3.0*GCEO2 - 11.0961*T, 0.01 <= T), (0, True))"
 CeO-06Zin,H_R2O3,not_line_compound(4 G params),,,,,,,
-CeO-08Dju,CE11O20,ok,31.0,0.0,-11157401.104897292,-1018.684682779425,True,False,"Piecewise((-121419.0 + 2.0*GCE2O3F + 7.0*GCEO2 - 40.45*T, 0.01 <= T), (0, True))"
+CeO-08Dju,A_R2O3_D52,not_line_compound(0 G params),,,,,,,
 CeO-08Dju,CE7O12,ok,19.0,0.0,-6839374.550548323,-635.2573572220125,True,False,"Piecewise((-133719.0 + 2.0*GCE2O3F + 3.0*GCEO2 - 11.0961*T, 0.01 <= T), (0, True))"
-CeO-08Dju,H_R2O3,not_line_compound(4 G params),,,,,,,
-CeO-08Dju,X_R2O3,not_line_compound(4 G params),,,,,,,
 CePt-11Liu,CE18PT82,ok,1.0,1.0,-74165.0,6.301000000000007,False,False,"Piecewise((-74165.0 + 0.18*GHSERCE + 0.82*GHSERPT + 6.301*T, 0.01 <= T), (0, True))"
 CePt-11Liu,CE3PT2,ok,5.0,5.0,-450000.0,27.689999999999962,False,False,"Piecewise((-450000.0 + 3.0*GHSERCE + 2.0*GHSERPT + 27.69*T, 0.01 <= T), (0, True))"
 CePt-11Liu,CE3PT4,ok,7.0,7.0,-695401.0,20.44000000000004,False,False,"Piecewise((-695401.0 + 3.0*GHSERCE + 4.0*GHSERPT + 20.44*T, 0.01 <= T), (0, True))"
@@ -2135,16 +2132,15 @@ CoDy-96Su,CO7DY12,ok,19.0,19.0,-269490.0,122.09500000000001,False,False,"Piecewi
 CoDy-96Su,CO7DY2,ok,9.0,9.0,-137073.0,53.88799999999999,False,False,"Piecewise((-137073.0 + 7.0*GHSERCO + 2.0*GHSERDY + 53.888*T, 0.01 <= T), (0, True))"
 CoDy-96Su,CODY3_D011,ok,4.0,4.0,-37525.0,14.043000000000005,False,False,"Piecewise((-37525.0 + GHSERCO + 3.0*GHSERDY + 14.043*T, 0.01 <= T), (0, True))"
 CoDy-98Su,CO17DY2,not_line_compound(4 G params),,,,,,,
-CoDy-98Su,CO2DY_C15,ok,3.0,3.0,-57763.80643324897,4.102218382944938,True,False,"Piecewise((-56118.0 + 2.0*GHSERCO + GHSERDY - 24.043*T + 3.971*T*log(T), 0.01 <= T), (0, True))"
+CoDy-98Su,CO2DY_C15,ok,3.0,3.0,-57763.806433248945,4.10221838294489,True,False,"Piecewise((-56118.0 + 2.0*GHSERCO + GHSERDY - 24.043*T + 3.971*T*log(T), 0.01 <= T), (0, True))"
 CoDy-98Su,CO3DY,ok,4.0,4.0,-73458.00000000001,8.656000000000027,False,False,"Piecewise((-73458.0 + 3.0*GHSERCO + GHSERDY + 8.656*T, 0.01 <= T), (0, True))"
 CoDy-98Su,CO7DY12,ok,19.0,19.0,-308895.0,74.99400000000003,False,False,"Piecewise((-308895.0 + 7.0*GHSERCO + 12.0*GHSERDY + 74.994*T, 0.01 <= T), (0, True))"
-CoDy-98Su,CODY3_D011,ok,4.0,4.0,-45353.29157190635,11.903591044149623,True,False,"Piecewise((-50299.0 + GHSERCO + 3.0*GHSERDY + 96.481*T - 11.933*T*log(T), 0.01 <= T), (0, True))"
+CoDy-98Su,CODY3_D011,ok,4.0,4.0,-45353.291571906346,11.903591044149623,True,False,"Piecewise((-50299.0 + GHSERCO + 3.0*GHSERDY + 96.481*T - 11.933*T*log(T), 0.01 <= T), (0, True))"
 CoEr-09Wan,CO2ER_C15,ok,3.0,3.0,-65972.0,1.6300000000000043,False,False,"Piecewise((-65972.0 + 2.0*GHSERCO + GHSERER + 1.63*T, 0.01 <= T), (0, True))"
 CoEr-09Wan,CO3ER,ok,4.0,4.0,-90885.0,8.360000000000001,False,False,"Piecewise((-90885.0 + 3.0*GHSERCO + GHSERER + 8.36*T, 0.01 <= T), (0, True))"
 CoEr-09Wan,CO7ER12,ok,19.0,19.0,-296500.0,4.500000000000038,False,False,"Piecewise((-296500.0 + 7.0*GHSERCO + 12.0*GHSERER + 4.5*T, 0.01 <= T), (0, True))"
 CoEr-09Wan,CO7ER2,ok,9.0,9.0,-193942.0,20.853999999999978,False,False,"Piecewise((-193942.0 + 7.0*GHSERCO + 2.0*GHSERER + 20.854*T, 0.01 <= T), (0, True))"
 CoEr-09Wan,COER3_D011,ok,4.0,4.0,-41516.88050786344,-3.7303832455455765,True,False,"Piecewise((-41807.0 + GHSERCO + 3.0*GHSERER + 1.231*T - 0.7*T*log(T), 0.01 <= T), (0, True))"
-CoFe-02Ohn,B2_BCC,not_line_compound(2 G params),,,,,,,
 CoGa-05Su,COGA3,ok,4.0,4.0,-119993.10000000002,12.888000000000023,False,False,"Piecewise((-119993.1 + GHSERCO + 3.0*GHSERGA + 12.888*T, 0.01 <= T), (0, True))"
 CoGa-99Gro,COGA3,ok,4.0,4.0,-117999.99999999999,9.599999999999982,False,False,"Piecewise((-118000.0 + GHSERCO + 3.0*GHSERGA + 9.6*T, 0.01 <= T), (0, True))"
 CoGa-10Cha,COGA3,ok,4.0,4.0,-123080.0,12.17199999999999,False,False,"Piecewise((-123080.0 + GHSERCO + 3.0*GHSERGA + 12.172*T, 0.01 <= T), (0, True))"
@@ -2262,12 +2258,12 @@ CoSi-06Zha,CO2SI_C37,not_line_compound(4 G params),,,,,,,
 CoSi-06Zha,COSI2_C1,ok,3.0,0.0,-96318.65359043496,-90.77033551221882,True,False,"Piecewise((-123717.6 + 349.87443*T - 60.53316*T*log(T) - 190.2606*T**(-1.0) - 0.0129216*T**2.0, 0.01 <= T), (0, True))"
 CoSi-06Zha,COSI_B20,not_line_compound(4 G params),,,,,,,
 CoSm-98Su,CO17SM2,ok,19.0,19.0,-267276.0,90.52299999999998,False,False,"Piecewise((-267276.0 + 17.0*GHSERCO + 2.0*GHSERSM + 90.523*T, 0.01 <= T), (0, True))"
-CoSm-98Su,CO19SM5,ok,24.0,24.0,-467996.92973523564,168.4444623133331,True,False,"Piecewise((-479891.0 + 19.0*GHSERCO + 5.0*GHSERSM + 371.847*T - 28.698*T*log(T), 0.01 <= T), (0, True))"
+CoSm-98Su,CO19SM5,ok,24.0,24.0,-467996.92973523575,168.4444623133333,True,False,"Piecewise((-479891.0 + 19.0*GHSERCO + 5.0*GHSERSM + 371.847*T - 28.698*T*log(T), 0.01 <= T), (0, True))"
 CoSm-98Su,CO2SM_C15,ok,3.0,3.0,-58410.99999999999,17.528999999999993,False,False,"Piecewise((-58411.0 + 2.0*GHSERCO + GHSERSM + 17.529*T, 0.01 <= T), (0, True))"
 CoSm-98Su,CO3SM,ok,4.0,4.0,-77290.0,23.732999999999997,False,False,"Piecewise((-77290.0 + 3.0*GHSERCO + GHSERSM + 23.733*T, 0.01 <= T), (0, True))"
 CoSm-98Su,CO4SM9,ok,13.0,13.0,-202447.0,79.99700000000001,False,False,"Piecewise((-202447.0 + 4.0*GHSERCO + 9.0*GHSERSM + 79.997*T, 0.01 <= T), (0, True))"
 CoSm-98Su,CO7SM2,ok,9.0,9.0,-171979.0,54.04600000000002,False,False,"Piecewise((-171979.0 + 7.0*GHSERCO + 2.0*GHSERSM + 54.046*T, 0.01 <= T), (0, True))"
-CoSm-98Su,COSM3_D011,ok,4.0,4.0,-52611.730501879654,13.881591278727921,True,False,"Piecewise((-44248.0 + GHSERCO + 3.0*GHSERSM - 129.148*T + 20.18*T*log(T), 0.01 <= T), (0, True))"
+CoSm-98Su,COSM3_D011,ok,4.0,4.0,-52611.73050187967,13.881591278727944,True,False,"Piecewise((-44248.0 + GHSERCO + 3.0*GHSERSM - 129.148*T + 20.18*T*log(T), 0.01 <= T), (0, True))"
 CoSm-11Yua,CO17SM2,not_line_compound(2 G params),,,,,,,
 CoSm-11Yua,CO19SM5,ok,1.0,1.0,-14865.0,0.1600000000000009,False,False,"Piecewise((-14865.0 + 0.791667*GHSERCO + 0.208333*GHSERSM + 0.16*T, 0.01 <= T), (0, True))"
 CoSm-11Yua,CO2SM5,ok,1.0,1.0,-10747.999999999998,0.0999999999999983,False,False,"Piecewise((-10748.0 + 0.285714*GHSERCO + 0.714286*GHSERSM + 0.1*T, 0.01 <= T), (0, True))"
@@ -2307,19 +2303,25 @@ CoTh-08Wan,CO17TH2,ok,19.0,19.0,-391986.3400000001,12.540000000000074,False,Fals
 CoTh-08Wan,CO3TH7_D102,ok,10.0,10.0,-317736.4,35.49999999999996,False,False,"Piecewise((-317736.4 + 3.0*GHSERCO + 7.0*GHSERTH + 35.5*T, 0.01 <= T), (0, True))"
 CoTh-08Wan,CO7TH2_ALPHA,ok,9.0,9.0,-278644.99999999994,10.799999999999937,False,False,"Piecewise((-278645.0 + 7.0*GHSERCO + 2.0*GHSERTH + 10.8*T, 0.01 <= T), (0, True))"
 CoTh-08Wan,COTH_B33,ok,2.0,2.0,-60158.19999999999,-8.82000000000001,False,False,"Piecewise((-60158.2 + GHSERCO + GHSERTH - 8.82*T, 0.01 <= T), (0, True))"
+CoTi-00Cac,B2_BCC,not_line_compound(6 G params),,,,,,,
 CoTi-00Cac,C15_LAVES,not_line_compound(4 G params),,,,,,,
 CoTi-00Cac,COTI2,ok,3.0,3.0,-113930.0,30.196999999999996,False,False,"Piecewise((-113930.0 + GHSERCO + 2.0*GHSERTI + 30.197*T, 0.01 <= T), (0, True))"
+CoTi-00Cac,L12_FCC,not_line_compound(2 G params),,,,,,,
+CoTi-01Dav-LB,C15_LAVES,not_line_compound(4 G params),,,,,,,
+CoTi-01Dav-LB,C36_LAVES,not_line_compound(4 G params),,,,,,,
 CoTi-01Dav-LB,COTI2,ok,3.0,3.0,-109812.0,21.150000000000006,False,False,"Piecewise((-109812.0 + GHSERCO + 2.0*GHSERTI + 21.15*T, 0.01 <= T), (0, True))"
 CoTi-01Dav-LB,L12_FCC,not_line_compound(2 G params),,,,,,,
 CoTi-18Zho,COTI2,ok,3.0,3.0,-109812.0,21.150000000000006,False,False,"Piecewise((-109812.0 + GHSERCO + 2.0*GHSERTI + 21.15*T, 0.01 <= T), (0, True))"
 CoTi-18Zho,L12_FCC,not_line_compound(2 G params),,,,,,,
 CoTi-20Wu,B2_BCC,not_line_compound(6 G params),,,,,,,
+CoTi-20Wu,C15_LAVES,not_line_compound(4 G params),,,,,,,
 CoTi-20Wu,COTI2,ok,3.0,3.0,-110112.0,21.150000000000006,False,False,"Piecewise((-110112.0 + GHSERCO + 2.0*GHSERTI + 21.15*T, 0.01 <= T), (0, True))"
 CoTi-20Wu,L12_FCC,not_line_compound(2 G params),,,,,,,
 CoTi-22Yan,C15_LAVES,not_line_compound(4 G params),,,,,,,
 CoTi-22Yan,COTI2,ok,3.0,3.0,-108755.7,26.65889999999999,False,False,"Piecewise((-108755.7 + GHSERCO + 2.0*GHSERTI + 26.6589*T, 0.01 <= T), (0, True))"
 CoTi-22Yan,L12_FCC,not_line_compound(2 G params),,,,,,,
 CoTi-24Tur,C15_LAVES,not_line_compound(4 G params),,,,,,,
+CoTi-24Tur,C36_LAVES,not_line_compound(4 G params),,,,,,,
 CoTi-24Tur,COTI2,ok,3.0,3.0,-108756.0,35.105,False,False,"Piecewise((-108756.0 + GHSERCO + 2.0*GHSERTI + 35.105*T, 0.01 <= T), (0, True))"
 CoTi-24Tur,L12_FCC,not_line_compound(2 G params),,,,,,,
 CoU-08Wan,CO2U_C15,not_line_compound(4 G params),,,,,,,
@@ -2459,13 +2461,12 @@ CrNb-17Laf,C15_LAVES,not_line_compound(4 G params),,,,,,,
 CrNb-93Cos-LB,C15_LAVES,not_line_compound(4 G params),,,,,,,
 CrNb-18Jia,C15_LAVES,not_line_compound(4 G params),,,,,,,
 CrNi-06Hal,CRNI2,ok,3.0,3.0,-8260.0,-5.600000000000001,False,False,"Piecewise((-8260.0 + GHSERCR + 2.0*GHSERNI - 5.6*T, 0.01 <= T), (0, True))"
-CrNi-06Hal,L12_FCC,not_line_compound(2 G params),,,,,,,
-CrNi-16Tan,A1_FCC,not_line_compound(2 G params),,,,,,,
 CrNi-16Tan,CRNI2,ok,3.0,3.0,-6000.0,-6.799999999999999,False,False,"Piecewise((-6000.0 + GHSERCR + 2.0*GHSERNI - 6.8*T, 0.01 <= T), (0, True))"
-CrNi-16Tan,FCC_4SL,not_line_compound(14 G params),,,,,,,
 CrNi-20Zha,CRNI2,not_line_compound(4 G params),,,,,,,
 CrNi-21Hao-3g,CRNI2,not_line_compound(4 G params),,,,,,,
+CrNi-92Lee-LB,A1_FCC,not_line_compound(2 G params),,,,,,,
 CrNi-92Lee-LB,CRNI2,ok,3.0,3.0,-7094.999999999999,-5.600000000000001,False,False,"Piecewise((-7095.0 + GHSERCR + 2.0*GHSERNI - 5.6*T, 0.01 <= T), (0, True))"
+CrNi-92Lee-LB,L12_FCC,not_line_compound(2 G params),,,,,,,
 CrO-06Pov,CR2O3_D51,not_line_compound(4 G params),,,,,,,
 CrP-99Mie-LB,M2P_C22,ok,3.0,3.0,-159530.0,5.0,False,False,"Piecewise((-159530.0 + 2.0*GHSERCR + GHSERPP + 5.0*T, 0.01 <= T), (0, True))"
 CrP-99Mie-LB,M3P_D0E,ok,4.0,4.0,-179386.67453938787,6.960896131327551,True,False,"Piecewise((-176091.0 + 3.0*GHSERCR + GHSERPP - 49.399*T + 7.9518*T*log(T), 0.01 <= T), (0, True))"
@@ -2656,6 +2657,7 @@ CuPr-96Zhu,CU2PR,ok,3.0,3.0,-59061.00000000001,0.6300000000000092,False,False,"P
 CuPr-96Zhu,CU4PR,ok,5.0,5.0,-75295.0,0.6000000000000019,False,False,"Piecewise((-75295.0 + 4.0*GHSERCU + GHSERPR + 0.6*T, 0.01 <= T), (0, True))"
 CuPr-96Zhu,CU5PR_D2D,ok,6.0,6.0,-82530.00000000001,0.6600000000000166,False,False,"Piecewise((-82530.0 + 5.0*GHSERCU + GHSERPR + 0.66*T, 0.01 <= T), (0, True))"
 CuPr-96Zhu,CU6PR,ok,7.0,7.0,-88956.00000000001,0.3500000000000212,False,False,"Piecewise((-88956.0 + 6.0*GHSERCU + GHSERPR + 0.35*T, 0.01 <= T), (0, True))"
+CuPr-96Zhu,CUPR_B27,not_line_compound(0 G params),,,,,,,
 CuPu-09Wan,CU17PU4,ok,21.0,21.0,-685860.0,151.1999999999999,False,False,"Piecewise((-685860.0 + 17.0*GHSERCU + 4.0*GHSERPU + 151.2*T, 0.01 <= T), (0, True))"
 CuPu-09Wan,CU2PU,ok,3.0,3.0,-158100.0,63.60000000000001,False,False,"Piecewise((-158100.0 + 2.0*GHSERCU + GHSERPU + 63.6*T, 0.01 <= T), (0, True))"
 CuPu-09Wan,CU4PU,ok,5.0,5.0,-170000.0,40.0,False,False,"Piecewise((-170000.0 + 4.0*GHSERCU + GHSERPU + 40.0*T, 0.01 <= T), (0, True))"
@@ -3117,8 +3119,6 @@ FeNd-95Hal-LB,FE17ND5,ok,22.0,22.0,-135850.0,59.356000000000016,False,False,"Pie
 FeNd-16Che,FE17ND2,ok,19.0,19.0,-165000.0,89.54200000000003,False,False,"Piecewise((-165000.0 + 17.0*GHSERFE + 2.0*GHSERND + 89.542*T, 0.01 <= T), (0, True))"
 FeNd-16Che,FE17ND5,ok,22.0,22.0,-165000.0,83.88799999999999,False,False,"Piecewise((-165000.0 + 17.0*GHSERFE + 5.0*GHSERND + 83.888*T, 0.01 <= T), (0, True))"
 FeNi-00Ans-4SL,A1_FCC,not_line_compound(2 G params),,,,,,,
-FeNi-10Cac,BCC_A2,not_line_compound(2 G params),,,,,,,
-FeNi-10Cac,FCC_4SL,not_line_compound(14 G params),,,,,,,
 FeNp-10Kur,FE2NP_C15,ok,3.0,3.0,-65210.00000000001,25.188000000000013,False,False,"Piecewise((-65210.0 + 2.0*GLIQFE + GLIQNP + 25.188*T, 0.01 <= T), (0, True))"
 FeNp-10Kur,FENP6_D2C,ok,7.0,7.0,-107456.99999999999,98.30799999999998,False,False,"Piecewise((-107457.0 + GLIQFE + 6.0*GLIQNP + 98.308*T, 0.01 <= T), (0, True))"
 FeO-02Luo,CORUNDUM_D51,ok,5.0,0.0,-794599.6628630182,-151.2574962224015,True,False,"Piecewise((GFE2O3S, 0.01 <= T), (0, True))"
@@ -3153,8 +3153,6 @@ FeP-14Mie,M2P_C22,ok,3.0,3.0,-171763.58046856473,31.332332906748952,True,False,"
 FeP-14Mie,M3P_D0E,ok,4.0,4.0,-186193.80178439588,37.25021758998497,True,False,"Piecewise((-184130.0 + 3.0*GHSERFE + GHSERPP - 14.2902*T + 8.2245*T*log(T) - 0.007518*T**2.0, 0.01 <= T), (0, True))"
 FePr-95Bae-LB,FE17PR2,ok,19.0,0.0,61059.16823552182,-834.672636620206,True,False,"Piecewise((-159600.0 + 2651.43423*T - 475.0*T*log(T) - 0.133*T**2.0, 0.01 <= T), (0, True))"
 FePr-16Che,FE17PR2,ok,19.0,19.0,-154090.53039317208,131.47651272272165,True,False,"Piecewise((-174947.1 + 17.0*GHSERFE + 2.0*GHSERPR + 411.43*T - 35.0*T*log(T) - 0.0355*T**2.0, 0.01 <= T), (0, True))"
-FePt-01Fre-orig,A1_FCC,not_line_compound(2 G params),,,,,,,
-FePt-01Fre-LB,A1_FCC,not_line_compound(2 G params),,,,,,,
 FePu-01Kur,FE2PU_C15,ok,3.0,3.0,-55130.00000000001,3.0380000000000122,False,False,"Piecewise((-55130.0 + 2.0*GLIQFE + GLIQPU + 3.038*T, 0.01 <= T), (0, True))"
 FePu-01Kur,FEPU6_D2C,ok,7.0,7.0,-161300.0,170.4,False,False,"Piecewise((-161300.0 + GLIQFE + 6.0*GLIQPU + 170.4*T, 0.01 <= T), (0, True))"
 FePu-04Tur,FE2PU_C15,not_line_compound(4 G params),,,,,,,
@@ -3218,12 +3216,9 @@ FeTe-19Arv,FETE_C38,not_line_compound(2 G params),,,,,,,
 FeTh-08Wan,FE3TH7_D102,ok,10.0,10.0,-98801.5,13.700000000000003,False,False,"Piecewise((-98801.5 + 3.0*GHSERFE + 7.0*GHSERTH + 13.7*T, 0.01 <= T), (0, True))"
 FeTh-08Wan,FE5TH_D2D,ok,6.0,6.0,-80781.66,4.319999999999994,False,False,"Piecewise((-80781.66 + 5.0*GHSERFE + GHSERTH + 4.32*T, 0.01 <= T), (0, True))"
 FeTh-08Wan,FE7TH2_ALPHA,ok,9.0,9.0,-130513.5,8.639999999999988,False,False,"Piecewise((-130513.5 + 7.0*GHSERFE + 2.0*GHSERTH + 8.64*T, 0.01 <= T), (0, True))"
-FeTi-09Key,B2_BCC,not_line_compound(2 G params),,,,,,,
 FeTi-09Key,C14_LAVES,not_line_compound(8 G params),,,,,,,
 FeTi-11Wan,FETI_B2,not_line_compound(4 G params),,,,,,,
-FeTi-12Guo,B2_BCC,not_line_compound(2 G params),,,,,,,
 FeTi-12Guo,C14_LAVES,not_line_compound(4 G params),,,,,,,
-FeTi-21San,B2_BCC,not_line_compound(2 G params),,,,,,,
 FeTi-21San,C14_LAVES,not_line_compound(4 G params),,,,,,,
 FeTi-21Zha,B2_BCC,not_line_compound(2 G params),,,,,,,
 FeTi-21Zha,C14_LAVES,not_line_compound(4 G params),,,,,,,
@@ -3232,7 +3227,6 @@ FeTi-22Kri,FETI_B2,not_line_compound(4 G params),,,,,,,
 FeTi-89Bal,C14_LAVES,ok,3.0,3.0,-101999.99999999999,23.99999999999998,False,False,"Piecewise((-102000.0 + 2.0*GHSERFE + GHSERTI + 24.0*T, 0.01 <= T), (0, True))"
 FeTi-94Har,FE2TI_C14,not_line_compound(4 G params),,,,,,,
 FeTi-98Dum,FETI_B2,ok,2.0,0.0,-39332.25148401836,-84.03733047747728,True,False,"Piecewise((-60000.0 + 243.0*T - 44.9929*T*log(T) + 102000.0*T**(-1.0) - 0.00843*T**2.0, 0.01 <= T), (0, True))"
-FeTi-98Har-LB,B2_BCC,not_line_compound(2 G params),,,,,,,
 FeTi-98Har-LB,C14_LAVES,not_line_compound(4 G params),,,,,,,
 FeTi-98Jon,FETI_B2,ok,2.0,0.0,-42978.25148401836,-83.35633047747727,True,False,"Piecewise((GFETI, 0.01 <= T), (0, True))"
 FeTi-98Ran,FETI_B2,ok,2.0,0.0,-30968.472609369248,-87.44339945807046,True,False,"Piecewise((-51584.05 + 238.686*T - 44.858*T*log(T) + 100500.0*T**(-1.0) - 0.008493*T**2.0, 0.01 <= T), (0, True))"
@@ -3390,7 +3384,6 @@ GaNi-99Gro,GA4NI,ok,5.0,5.0,-121800.95,20.744250000000008,False,False,"Piecewise
 GaNi-99Gro,GA4NI3,ok,7.0,7.0,-250119.99999999997,9.66552999999996,False,False,"Piecewise((-250120.0 + 4.0*GHSERGA + 3.0*GHSERNI + 9.66553*T, 0.01 <= T), (0, True))"
 GaNi-99Gro,GANI3_L12,ok,4.0,4.0,-111206.24000000002,12.44952000000002,False,False,"Piecewise((-111206.24 + GHSERGA + 3.0*GHSERNI + 12.44952*T, 0.01 <= T), (0, True))"
 GaNi-99Gro,GANI_B2,not_line_compound(4 G params),,,,,,,
-GaNi-15Cao,A1_FCC,not_line_compound(2 G params),,,,,,,
 GaNi-15Cao,GA3NI2_D513,ok,5.0,5.0,-262471.0,66.07170000000006,False,False,"Piecewise((-262471.0 + 3.0*GHSERGA + 2.0*GHSERNI + 66.0717*T, 0.01 <= T), (0, True))"
 GaNi-15Cao,GA3NI5,not_line_compound(2 G params),,,,,,,
 GaNi-15Cao,GA7NI3_D8F,ok,10.0,10.0,-496165.0,228.43219999999997,False,False,"Piecewise((-496165.0 + 7.0*GHSERGA + 3.0*GHSERNI + 228.4322*T, 0.01 <= T), (0, True))"
@@ -3880,9 +3873,9 @@ InLa-02Wei-LB,INLA_B2,ok,2.0,2.0,-115213.93999999999,27.035299999999964,False,Fa
 InLi-20Zho,IN2LI3,ok,5.0,5.0,-149987.68999999997,47.99999999999996,False,False,"Piecewise((-149987.69 + 2.0*GHSERIN + 3.0*GHSERLI + 48.0*T, 0.01 <= T), (0, True))"
 InLi-20Zho,IN3LI13,ok,16.0,16.0,-320000.0,107.99999999999996,False,False,"Piecewise((-320000.0 + 3.0*GHSERIN + 13.0*GHSERLI + 108.0*T, 0.01 <= T), (0, True))"
 InLi-20Zho,INLI3_L12,ok,4.0,4.0,-100413.56,36.98,False,False,"Piecewise((-100413.56 + GHSERIN + 3.0*GHSERLI + 36.98*T, 0.01 <= T), (0, True))"
-InLi-22Gie,IN2LI3,ok,5.0,5.0,-214433.5677230175,115.37750032048376,True,False,"Piecewise((-254024.89 + 2.0*GHSERIN + 3.0*GHSERLI + 792.4355*T - 95.5259*T*log(T), 0.01 <= T), (0, True))"
-InLi-22Gie,IN3LI13,ok,16.0,16.0,-407137.7073143032,208.75084222415643,True,False,"Piecewise((-402819.03 + 3.0*GHSERIN + 13.0*GHSERLI + 134.8964*T + 10.4201*T*log(T), 0.01 <= T), (0, True))"
-InLi-22Gie,INLI2,ok,3.0,3.0,-112687.37647878911,55.53027934394945,True,False,"Piecewise((-134998.27 + GHSERIN + 2.0*GHSERLI + 437.0727*T - 53.8317*T*log(T), 0.01 <= T), (0, True))"
+InLi-22Gie,IN2LI3,ok,5.0,5.0,-214433.56772301762,115.37750032048405,True,False,"Piecewise((-254024.89 + 2.0*GHSERIN + 3.0*GHSERLI + 792.4355*T - 95.5259*T*log(T), 0.01 <= T), (0, True))"
+InLi-22Gie,IN3LI13,ok,16.0,16.0,-407137.70731430314,208.75084222415626,True,False,"Piecewise((-402819.03 + 3.0*GHSERIN + 13.0*GHSERLI + 134.8964*T + 10.4201*T*log(T), 0.01 <= T), (0, True))"
+InLi-22Gie,INLI2,ok,3.0,3.0,-112687.37647878913,55.530279343949545,True,False,"Piecewise((-134998.27 + GHSERIN + 2.0*GHSERLI + 437.0727*T - 53.8317*T*log(T), 0.01 <= T), (0, True))"
 InLi-22Gie,INLI6,ok,7.0,7.0,-137005.14486589647,68.0883850456606,True,False,"Piecewise((-134228.95 + GHSERIN + 6.0*GHSERLI + 20.6122*T + 6.6984*T*log(T), 0.01 <= T), (0, True))"
 InLi-22Gie,INLI_B32,not_line_compound(4 G params),,,,,,,
 InMn-15Wan,INMN3_D83,ok,4.0,4.0,2679.9999999999995,-13.539999999999997,False,False,"Piecewise((2680.0 + GHSERIN + 3.0*GHSERMN - 13.54*T, 0.01 <= T), (0, True))"
@@ -4314,12 +4307,10 @@ MnNb-12Liu,MU_D85,not_line_compound(4 G params),,,,,,,
 MnNd-16Ron,MN17ND2,ok,19.0,19.0,-50000.0,-3.069000000000007,False,False,"Piecewise((-50000.0 + 17.0*GHSERMN + 2.0*GHSERND - 3.069*T, 0.01 <= T), (0, True))"
 MnNi-01Mie,MNNI,ok,2.0,2.0,-36300.0,0.0,False,True,"Piecewise((-36300.0 + GHSERMN + GHSERNI, 0.01 <= T), (0, True))"
 MnNi-01Mie,MNNI2,ok,3.0,3.0,-48100.0,0.0,False,True,"Piecewise((-48100.0 + GHSERMN + 2.0*GHSERNI, 0.01 <= T), (0, True))"
-MnNi-07Fra-2SL,A1_FCC,not_line_compound(2 G params),,,,,,,
-MnNi-07Fra-no-wildcards,A1_FCC,not_line_compound(2 G params),,,,,,,
-MnNi-07Fra,A1_FCC,not_line_compound(2 G params),,,,,,,
 MnNi-08Liu,A1_FCC,not_line_compound(2 G params),,,,,,,
 MnNi-08Liu,L12_FCC,not_line_compound(2 G params),,,,,,,
 MnNi-08Liu,MNNI2,not_line_compound(2 G params),,,,,,,
+MnNi-19Wal-4sl,A1_FCC,not_line_compound(2 G params),,,,,,,
 MnNi-19Wal-4sl,FCC_4SL,not_line_compound(20 G params),,,,,,,
 MnNi-19Wal-4sl,MNNI2,not_line_compound(2 G params),,,,,,,
 MnNi-19Wal,A1_FCC,not_line_compound(2 G params),,,,,,,
@@ -4650,7 +4641,7 @@ NiP-99Shi,M3P_D0E,ok,4.0,3.0,-216337.56235460602,-45.63056888642921,True,False,"
 NiP-99Shi,NI12P5_L,ok,1.0,0.706,-61043.31773225418,-14.311206452610138,True,False,"Piecewise((-56690.6 + 0.706*GHSERNI + 0.294*GREDPP - 4.9716*T, 0.01 <= T), (0, True))"
 NiP-15Mie,M2P_C22,ok,3.0,3.0,-194450.62044495202,26.505320141793597,True,False,"Piecewise((-175320.0 + 2.0*GHSERNI + GHSERPP + GPRED + 5.05*T, 0.01 <= T), (0, True))"
 NiP-15Mie,M3P_D0E,ok,4.0,4.0,-222690.620444952,40.275320141793536,True,False,"Piecewise((-203560.0 + 3.0*GHSERNI + GHSERPP + GPRED + 18.82*T, 0.01 <= T), (0, True))"
-NiP-15Mie,NI12P5_L,ok,17.0,17.0,-1049453.1022247602,164.7866007089681,True,False,"Piecewise((-953800.0 + 12.0*GHSERNI + 5.0*GHSERPP + 5.0*GPRED + 57.51*T, 0.01 <= T), (0, True))"
+NiP-15Mie,NI12P5_L,ok,17.0,17.0,-1049453.10222476,164.7866007089677,True,False,"Piecewise((-953800.0 + 12.0*GHSERNI + 5.0*GHSERPP + 5.0*GPRED + 57.51*T, 0.01 <= T), (0, True))"
 NiP-15Mie,NI5P2_L,ok,7.0,7.0,-427121.240889904,69.30064028358707,True,False,"Piecewise((-388860.0 + 5.0*GHSERNI + 2.0*GHSERPP + 2.0*GPRED + 26.39*T, 0.01 <= T), (0, True))"
 NiPr-05Hua,NI2PR_C15,ok,3.0,3.0,-110136.0,13.535999999999998,False,False,"Piecewise((-110136.0 + 2.0*GHSERNI + GHSERPR + 13.536*T, 0.01 <= T), (0, True))"
 NiPr-05Hua,NI3PR,ok,4.0,4.0,-133648.00000000003,17.608000000000036,False,False,"Piecewise((-133648.0 + 3.0*GHSERNI + GHSERPR + 17.608*T, 0.01 <= T), (0, True))"
@@ -4666,7 +4657,6 @@ NiPr-15Rah,NI5PR_D2D,ok,6.0,6.0,-164616.0,33.342000000000034,False,False,"Piecew
 NiPr-15Rah,NI7PR2,ok,9.0,9.0,-261746.99999999997,42.56099999999997,False,False,"Piecewise((-261747.0 + 7.0*GHSERNI + 2.0*GHSERPR + 42.561*T, 0.01 <= T), (0, True))"
 NiPr-15Rah,NIPR3_D011,ok,4.0,4.0,-66584.0,1.2319999999999858,False,False,"Piecewise((-66584.0 + GHSERNI + 3.0*GHSERPR + 1.232*T, 0.01 <= T), (0, True))"
 NiPr-15Rah,NIPR_B33,ok,2.0,2.0,-58522.00000000001,2.6080000000000116,False,False,"Piecewise((-58522.0 + GHSERNI + GHSERPR + 2.608*T, 0.01 <= T), (0, True))"
-NiPt-09Lu,A1_FCC,not_line_compound(2 G params),,,,,,,
 NiSb-08Cao,NI3SB_D0A,ok,4.0,4.0,-96249.624,0.0,False,True,"Piecewise((-96249.624 + 3.0*GHSERNI + GHSERSB, 0.01 <= T), (0, True))"
 NiSb-08Cao,NI5SB2_LT,ok,1.0,1.0,-26450.0,0.649999999999998,False,False,"Piecewise((-26450.0 + 0.717*GHSERNI + 0.283*GHSERSB + 0.65*T, 0.01 <= T), (0, True))"
 NiSb-08Cao,NISB2_C18,ok,3.0,3.0,-76807.68,6.12,False,False,"Piecewise((-76807.68 + GHSERNI + 2.0*GHSERSB + 6.12*T, 0.01 <= T), (0, True))"
@@ -5190,6 +5180,7 @@ PdSn-20Cui,PDSN3,not_line_compound(2 G params),,,,,,,
 PdSn-20Cui,PDSN4_D1C,not_line_compound(2 G params),,,,,,,
 PdSn-20Cui,PDSN_B31,not_line_compound(4 G params),,,,,,,
 PdTb-00Du-LB,PD21TB10,ok,31.0,31.0,-2556169.9999999995,238.99499999999927,False,False,"Piecewise((-2556170.0 + 21.0*GHSERPD + 10.0*GHSERTB + 238.995*T, 0.01 <= T), (0, True))"
+PdTb-00Du-LB,PD2TB3_D5A,not_line_compound(0 G params),,,,,,,
 PdTb-00Du-LB,PD2TB5,ok,7.0,7.0,-427789.0,75.39999999999996,False,False,"Piecewise((-427789.0 + 2.0*GHSERPD + 5.0*GHSERTB + 75.4*T, 0.01 <= T), (0, True))"
 PdTb-00Du-LB,PD3TB2_ALPHA,ok,5.0,5.0,-414548.00000000006,30.527000000000125,False,False,"Piecewise((-414548.0 + 3.0*GHSERPD + 2.0*GHSERTB + 30.527*T, 0.01 <= T), (0, True))"
 PdTb-00Du-LB,PD3TB_L12,not_line_compound(2 G params),,,,,,,
@@ -5357,7 +5348,6 @@ RuSn-99Cha,RU3SN7_D8F,ok,10.0,10.0,-256090.0,77.10000000000002,False,False,"Piec
 RuSn-12Lon,RU2SN3,ok,5.0,0.0,-100336.2452550102,-237.09869072499544,True,False,"Piecewise((5.0*GRU2SN3, 0.01 <= T), (0, True))"
 RuSn-12Lon,RU3SN7_D8F,ok,10.0,0.0,-168521.68777147462,-523.6590343818092,True,False,"Piecewise((10.0*GRU3SN7, 0.01 <= T), (0, True))"
 RuTi-09Gao,B2_BCC,not_line_compound(2 G params),,,,,,,
-RuTi-21Liu,A2_BCC,not_line_compound(2 G params),,,,,,,
 RuTi-21Liu,B2_BCC,not_line_compound(2 G params),,,,,,,
 RuU-11Ber,RU3U_L12,ok,4.0,0.0,-142013.47673399476,-186.28310897405245,True,False,"Piecewise((-186802.0 + 540.77*T - 101.224*T*log(T) + 235907.0*T**(-1.0) - 0.0092301*T**2.0, 0.01 <= T), (0, True))"
 RuU-11Ber,RU4U3,ok,7.0,7.0,-392680.00000000006,68.80000000000008,False,False,"Piecewise((-392680.0 + 4.0*GHSERRU + 3.0*GHSERUU + 68.8*T, 0.01 <= T), (0, True))"
@@ -5452,6 +5442,7 @@ SnSe-96Feu-LB,SNSE2_C6,ok,3.0,0.0,-106009.6290109468,-169.56200228110643,True,Fa
 SnSe-96Feu-LB,SNSE_B16,ok,2.0,0.0,-103302.70953434386,-107.77837258912278,True,False,"Piecewise((-126343.74 + 268.9928*T - 52.62*T*log(T) + 122845.0*T**(-1.0) - 0.00364*T**2.0 + 2.2152e-07*T**3.0, 0.01 <= T), (0, True))"
 TlSe-00Roe-LB,TL2SE,ok,3.0,0.0,-85678.11126470513,-201.63230654649755,True,False,"Piecewise((-118876.04 + 332.90673*T - 73.4721*T*log(T) - 0.0153555*T**2.0, 0.01 <= T), (0, True))"
 TlSe-00Roe-LB,TLSE_B37,ok,2.0,0.0,-57073.2234532248,-124.95107878055707,True,False,"Piecewise((-77138.61 + 189.79412*T - 42.742213*T*log(T) - 0.01313993*T**2.0, 0.01 <= T), (0, True))"
+ZnSe-14Che,ZNSE_B3,not_line_compound(0 G params),,,,,,,
 SiSr-09Gar-ass,SI2SR_ALPHA,ok,3.0,3.0,-135000.00000000003,7.000000000000038,False,False,"Piecewise((-135000.0 + 2.0*GHSERSI + GHSERSR + 7.0*T, 0.01 <= T), (0, True))"
 SiSr-09Gar-ass,SI3SR5_D8L,ok,8.0,8.0,-390894.0,0.0,False,True,"Piecewise((-390894.0 + 3.0*GHSERSI + 5.0*GHSERSR, 0.01 <= T), (0, True))"
 SiSr-09Gar-ass,SISR2_C37,ok,3.0,3.0,-134099.0,0.0,False,True,"Piecewise((-134099.0 + GHSERSI + 2.0*GHSERSR, 0.01 <= T), (0, True))"
@@ -5731,6 +5722,7 @@ TlTe-10Gie,TL5TE3,not_line_compound(3 G params),,,,,,,
 TlTe-10Gie,TLTE,ok,2.0,2.0,-42871.5554,-19.748163099999996,False,False,"Piecewise((-42871.5554 + GHSERTE + GHSERTL - 19.7481631*T, 0.01 <= T), (0, True))"
 YbTe-15Wan,YBTE_B1,ok,2.0,2.0,-310698.0,44.23059999999994,False,False,"Piecewise((-310698.0 + GHSERTE + GHSERYB + 44.2306*T, 0.01 <= T), (0, True))"
 YbTe-15Gha,YBTE_B1,ok,2.0,2.0,-309918.0,40.42,False,False,"Piecewise((-309918.0 + GHSERTE + GHSERYB + 40.42*T, 0.01 <= T), (0, True))"
+ZnTe-97Feu-LB,ZNTE_B3,not_line_compound(0 G params),,,,,,,
 ZrTe-21Don,ZR3TE_D0E,ok,4.0,4.0,-194100.0,8.287999999999993,False,False,"Piecewise((-194100.0 + GHSERTE + 3.0*GHSERZR + 8.288*T, 0.01 <= T), (0, True))"
 ZrTe-21Don,ZR5TE4,ok,9.0,9.0,-740313.0,21.4469999999999,False,False,"Piecewise((-740313.0 + 4.0*GHSERTE + 5.0*GHSERZR + 21.447*T, 0.01 <= T), (0, True))"
 ZrTe-21Don,ZRTE2_B81,not_line_compound(4 G params),,,,,,,
